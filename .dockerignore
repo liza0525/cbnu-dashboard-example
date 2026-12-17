@@ -1,0 +1,22 @@
+# Files not uploaded to the container (same as .gcloudignore)
+.git/
+.gitignore
+.gcloudignore
+.dockerignore
+.venv/
+.tools/
+__pycache__/
+*.pyc
+bundle/*/
+!bundle/*.zip
+*Zone.Identifier
+workbook/
+/*.html
+presentation/
+docs/
+capture.py
+check_pages.py
+run.bat
+run.command
+AGENTS.md
+CLAUDE.md

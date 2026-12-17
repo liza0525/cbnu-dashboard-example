@@ -1,0 +1,23 @@
+# Files not uploaded to Cloud Run (gcloud run deploy --source)
+.git/
+.gitignore
+.gcloudignore
+.venv/
+.tools/
+__pycache__/
+*.pyc
+bundle/*/
+!bundle/*.zip
+*Zone.Identifier
+
+# course materials and tools not needed to run the dashboard
+workbook/
+/*.html
+presentation/
+docs/
+capture.py
+check_pages.py
+run.bat
+run.command
+AGENTS.md
+CLAUDE.md
