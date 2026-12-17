@@ -120,8 +120,24 @@ else:
     })
     st.dataframe(summary, hide_index=True, width="stretch", key="anom_spc_table",
                  column_config={c: st.column_config.NumberColumn(format="%.2f") for c in ("평균(중심선)", "하한", "상한")})
+    if not b.time_column:
+        st.caption(f"시간 정보가 없어 순서대로 잇는 관리도 대신, 센서값 분포에 관리한계(하한·평균·상한)를 겹쳐 봅니다. "
+                   f"{good}·{bad}은 각 그룹 안의 비율(%)이라, 빨간 분포가 한계선 밖에 많을수록 그 센서의 이탈이 {bad}과 관련 있습니다.")
+    test_rows = b.rows("test")
     for i in range(0, len(sensors), 2):
         cols = st.columns(2)
         for col, sensor in zip(cols, sensors[i:i + 2]):
             with col:
-                ui.blocks.control_chart(b, sensor, key=f"anom_control_{sensor}")
+                if b.time_column:
+                    ui.blocks.control_chart(b, sensor, key=f"anom_control_{sensor}")
+                    continue
+                lim = limits.loc[sensor]
+                fig = go.Figure()
+                for value, color in ((0, ui.GOOD), (1, ui.BAD)):
+                    fig.add_histogram(x=test_rows.loc[actual == value, sensor], name=f"실제 {b.label_names[value]}",
+                                      marker_color=color, opacity=0.7, nbinsx=50, histnorm="percent")
+                fig.update_layout(barmode="overlay", xaxis_title=b.label(sensor), yaxis_title="비율 (각 그룹 안에서 %)")
+                ui.ref_line(fig, x=lim["lcl"], text="하한")
+                ui.ref_line(fig, x=lim["center"], text="평균")
+                ui.ref_line(fig, x=lim["ucl"], text="상한")
+                chart(fig, f"관리한계와 분포 — {b.label(sensor)}", key=f"anom_control_{sensor}", height=340)
