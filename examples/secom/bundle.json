@@ -1,0 +1,95 @@
+{
+  "format_version": 2,
+  "created_at": "2026-12-09T12:58:09+00:00",
+  "dataset": {
+    "name": "SECOM 반도체 공정",
+    "description": "반도체 제조 공정 1,567건의 익명 센서 590개와 최종 검사 판정",
+    "source": "https://archive.ics.uci.edu/dataset/179",
+    "target_description": "최종 검사 불합격(result = 1)을 불량으로 정의"
+  },
+  "target": {
+    "column": "result",
+    "positive_value": 1,
+    "label_names": {
+      "0": "합격",
+      "1": "불합격"
+    }
+  },
+  "id_column": "sample_id",
+  "time_column": "timestamp",
+  "split": {
+    "train": 1096,
+    "test": 471
+  },
+  "threshold": 0.12,
+  "threshold_note": "학습 데이터 5겹 교차검증에서 F1이 가장 높은 기준",
+  "models": [
+    {
+      "name": "RF",
+      "estimator": "RandomForestClassifier",
+      "file": "models/RF.pkl",
+      "predictable": true,
+      "metrics_test": {
+        "n": 471,
+        "positive_rate": 0.0658,
+        "accuracy": 0.8068,
+        "precision": 0.1341,
+        "recall": 0.3548,
+        "f1": 0.1947,
+        "roc_auc": 0.6723,
+        "confusion": {
+          "tn": 369,
+          "fp": 71,
+          "fn": 20,
+          "tp": 11
+        }
+      },
+      "shap": {
+        "file": "shap__RF.csv",
+        "space": "probability"
+      }
+    },
+    {
+      "name": "XGB",
+      "estimator": "XGBClassifier",
+      "file": "models/XGB.pkl",
+      "predictable": true,
+      "metrics_test": {
+        "n": 471,
+        "positive_rate": 0.0658,
+        "accuracy": 0.9002,
+        "precision": 0.1667,
+        "recall": 0.129,
+        "f1": 0.1455,
+        "roc_auc": 0.6866,
+        "confusion": {
+          "tn": 420,
+          "fp": 20,
+          "fn": 27,
+          "tp": 4
+        }
+      },
+      "native_file": "models/XGB.ubj",
+      "shap": {
+        "file": "shap__XGB.csv",
+        "space": "log_odds"
+      }
+    }
+  ],
+  "anomaly": {
+    "estimator": "IsolationForest",
+    "file": "models/anomaly.pkl",
+    "score": "negative_decision_function",
+    "threshold": 0.0,
+    "anomaly_rate_test": 0.0425,
+    "contamination": 0.05,
+    "note": "학습 양품의 상위 5%를 이상으로 판정 (예시 기본값)"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

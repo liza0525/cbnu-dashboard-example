@@ -1,0 +1,95 @@
+{
+  "format_version": 2,
+  "created_at": "2026-12-09T12:58:38+00:00",
+  "dataset": {
+    "name": "AI4I 2020 밀링 머신",
+    "description": "밀링 머신 10,000건의 운전 조건과 고장 여부 (실제 설비를 본뜬 합성 데이터)",
+    "source": "https://archive.ics.uci.edu/dataset/601",
+    "target_description": "기계 고장(Machine failure = 1)을 불량으로 정의"
+  },
+  "target": {
+    "column": "machine_failure",
+    "positive_value": 1,
+    "label_names": {
+      "0": "정상",
+      "1": "고장"
+    }
+  },
+  "id_column": "udi",
+  "time_column": null,
+  "split": {
+    "train": 7000,
+    "test": 3000
+  },
+  "threshold": 0.41,
+  "threshold_note": "학습 데이터 5겹 교차검증에서 F1이 가장 높은 기준",
+  "models": [
+    {
+      "name": "RF",
+      "estimator": "RandomForestClassifier",
+      "file": "models/RF.pkl",
+      "predictable": true,
+      "metrics_test": {
+        "n": 3000,
+        "positive_rate": 0.034,
+        "accuracy": 0.989,
+        "precision": 0.8966,
+        "recall": 0.7647,
+        "f1": 0.8254,
+        "roc_auc": 0.9681,
+        "confusion": {
+          "tn": 2889,
+          "fp": 9,
+          "fn": 24,
+          "tp": 78
+        }
+      },
+      "shap": {
+        "file": "shap__RF.csv",
+        "space": "probability"
+      }
+    },
+    {
+      "name": "XGB",
+      "estimator": "XGBClassifier",
+      "file": "models/XGB.pkl",
+      "predictable": true,
+      "metrics_test": {
+        "n": 3000,
+        "positive_rate": 0.034,
+        "accuracy": 0.9737,
+        "precision": 0.5772,
+        "recall": 0.8431,
+        "f1": 0.6853,
+        "roc_auc": 0.9766,
+        "confusion": {
+          "tn": 2835,
+          "fp": 63,
+          "fn": 16,
+          "tp": 86
+        }
+      },
+      "native_file": "models/XGB.ubj",
+      "shap": {
+        "file": "shap__XGB.csv",
+        "space": "log_odds"
+      }
+    }
+  ],
+  "anomaly": {
+    "estimator": "IsolationForest",
+    "file": "models/anomaly.pkl",
+    "score": "negative_decision_function",
+    "threshold": 0.0,
+    "anomaly_rate_test": 0.063,
+    "contamination": 0.05,
+    "note": "학습 양품의 상위 5%를 이상으로 판정 (예시 기본값)"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

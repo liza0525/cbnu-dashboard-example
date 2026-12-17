@@ -1,0 +1,14 @@
+# 모델 파일(pkl)은 만든 곳(Colab)과 같은 버전이어야 열린다.
+# 수업 전에 Colab에서 버전을 확인하고 scikit-learn과 xgboost 두 줄(xgboost-cpu도 같은 버전)을 맞춘다 (docs/skeleton-design.md "수업 전 점검").
+scikit-learn==1.6.1
+# Windows는 GPU 부분을 뺀 가벼운 패키지(같은 xgboost, 49 MB → 2 MB). Mac용은 없어서 Mac·Linux는 원래 패키지
+xgboost==3.4.1; sys_platform != "win32"
+xgboost-cpu==3.4.1; sys_platform == "win32"
+
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.2
+streamlit==1.68.0
+plotly==7.2.0
+# 발표용 화면 캡처(capture.py). 브라우저는 처음 캡처할 때 받는다
+playwright==1.65.2

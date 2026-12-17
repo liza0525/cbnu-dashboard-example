@@ -1,0 +1,34 @@
+# 화면 테마는 DESIGN.md(Evreghen Command Center)를 따른다 (AGENTS.md 7장).
+# 이 파일을 바꾸면 앱을 껐다 켜야 반영된다.
+
+[server]
+runOnSave = true
+
+[theme]
+# 라이트 모드 고정: 컴퓨터가 다크 모드여도 밝은 화면으로 열리고, 메뉴의 라이트/다크 전환도 사라진다.
+# 디자인을 적용해도 base = "light"는 지우거나 바꾸지 않는다. [theme.dark], [theme.light] 같은 하위 표는 만들지 않는다.
+# 발표 캡처와 포트폴리오가 늘 같은 밝은 화면으로 나오게 하려는 것이다.
+base = "light"
+
+# 색: 주 색(주황)은 버튼·선택 상태에만. 데이터 색은 ui/theme.py의 상수를 쓴다
+primaryColor = "#fe6e00"
+backgroundColor = "#fcfaf7"
+secondaryBackgroundColor = "#f3f4f6"
+textColor = "#423d38"
+linkColor = "#f97015"
+borderColor = "#e3e0dd"
+dataframeBorderColor = "#e3e0dd"
+dataframeHeaderBackgroundColor = "#edebe9"
+dataframeHeaderTextColor = "#423d38"
+showWidgetBorder = true
+
+# 글꼴: 시스템 글꼴 + 한글은 Noto Sans KR (없으면 맑은 고딕)
+font = "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif"
+headingFont = "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif"
+codeFont = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+baseFontSize = 15
+headingFontWeights = [700, 700, 700, 700, 600, 600]
+
+# 모서리: 기본 8px, 버튼 6px
+baseRadius = "8px"
+buttonRadius = "6px"

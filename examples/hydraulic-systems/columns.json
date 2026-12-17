@@ -1,0 +1,268 @@
+{
+  "cycle": {
+    "name": "사이클 번호",
+    "unit": null,
+    "role": "id",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "cooler": {
+    "name": "냉각기 상태",
+    "unit": "%",
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "valve": {
+    "name": "밸브 상태",
+    "unit": "%",
+    "role": "target",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "pump_leakage": {
+    "name": "펌프 누설 등급",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "accumulator": {
+    "name": "어큐뮬레이터 압력",
+    "unit": "bar",
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "stable_flag": {
+    "name": "안정 상태 (0 안정)",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "ts1_mean": {
+    "name": "온도 1 평균",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts1_std": {
+    "name": "온도 1 표준편차",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts1_min": {
+    "name": "온도 1 최소",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts1_max": {
+    "name": "온도 1 최대",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts2_mean": {
+    "name": "온도 2 평균",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts2_std": {
+    "name": "온도 2 표준편차",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts2_min": {
+    "name": "온도 2 최소",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts2_max": {
+    "name": "온도 2 최대",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts3_mean": {
+    "name": "온도 3 평균",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts3_std": {
+    "name": "온도 3 표준편차",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts3_min": {
+    "name": "온도 3 최소",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts3_max": {
+    "name": "온도 3 최대",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts4_mean": {
+    "name": "온도 4 평균",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts4_std": {
+    "name": "온도 4 표준편차",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts4_min": {
+    "name": "온도 4 최소",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ts4_max": {
+    "name": "온도 4 최대",
+    "unit": "°C",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "vs1_mean": {
+    "name": "진동 평균",
+    "unit": "mm/s",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "vs1_std": {
+    "name": "진동 표준편차",
+    "unit": "mm/s",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "vs1_min": {
+    "name": "진동 최소",
+    "unit": "mm/s",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "vs1_max": {
+    "name": "진동 최대",
+    "unit": "mm/s",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ce_mean": {
+    "name": "냉각 효율 평균",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ce_std": {
+    "name": "냉각 효율 표준편차",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ce_min": {
+    "name": "냉각 효율 최소",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "ce_max": {
+    "name": "냉각 효율 최대",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "cp_mean": {
+    "name": "냉각 출력 평균",
+    "unit": "kW",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "cp_std": {
+    "name": "냉각 출력 표준편차",
+    "unit": "kW",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "cp_min": {
+    "name": "냉각 출력 최소",
+    "unit": "kW",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "cp_max": {
+    "name": "냉각 출력 최대",
+    "unit": "kW",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "se_mean": {
+    "name": "효율 지수 평균",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "se_std": {
+    "name": "효율 지수 표준편차",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "se_min": {
+    "name": "효율 지수 최소",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "se_max": {
+    "name": "효율 지수 최대",
+    "unit": "%",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  }
+}

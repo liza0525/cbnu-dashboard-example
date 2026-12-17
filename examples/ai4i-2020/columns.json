@@ -1,0 +1,121 @@
+{
+  "udi": {
+    "name": "번호",
+    "unit": null,
+    "role": "id",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "product_id": {
+    "name": "제품 ID",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "type": {
+    "name": "제품 등급 (L/M/H)",
+    "unit": null,
+    "role": "group",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "air_temp_k": {
+    "name": "공기 온도",
+    "unit": "K",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "process_temp_k": {
+    "name": "공정 온도",
+    "unit": "K",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "rotational_speed_rpm": {
+    "name": "회전 속도",
+    "unit": "rpm",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "torque_nm": {
+    "name": "토크",
+    "unit": "Nm",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "tool_wear_min": {
+    "name": "공구 마모 시간",
+    "unit": "min",
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "machine_failure": {
+    "name": "고장 여부",
+    "unit": null,
+    "role": "target",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "twf": {
+    "name": "고장 원인: 공구 마모",
+    "unit": null,
+    "role": "leak",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "hdf": {
+    "name": "고장 원인: 방열 실패",
+    "unit": null,
+    "role": "leak",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "pwf": {
+    "name": "고장 원인: 동력 이상",
+    "unit": null,
+    "role": "leak",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "osf": {
+    "name": "고장 원인: 과부하",
+    "unit": null,
+    "role": "leak",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "rnf": {
+    "name": "고장 원인: 무작위",
+    "unit": null,
+    "role": "leak",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "type_code": {
+    "name": "제품 등급 (숫자)",
+    "unit": null,
+    "role": "feature",
+    "in_data": false,
+    "in_model_input": true
+  },
+  "temp_diff_k": {
+    "name": "공정·공기 온도차",
+    "unit": "K",
+    "role": "feature",
+    "in_data": false,
+    "in_model_input": true
+  },
+  "power_w": {
+    "name": "동력",
+    "unit": "W",
+    "role": "feature",
+    "in_data": false,
+    "in_model_input": true
+  }
+}

@@ -1,0 +1,4153 @@
+{
+  "sample_id": {
+    "name": "샘플 번호",
+    "unit": null,
+    "role": "id",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "result": {
+    "name": "판정 (-1 합격 / 1 불합격)",
+    "unit": null,
+    "role": "target",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "timestamp": {
+    "name": "검사 시각",
+    "unit": null,
+    "role": "time",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_000": {
+    "name": "센서 000",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_001": {
+    "name": "센서 001",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_002": {
+    "name": "센서 002",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_003": {
+    "name": "센서 003",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_004": {
+    "name": "센서 004",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_005": {
+    "name": "센서 005",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_006": {
+    "name": "센서 006",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_007": {
+    "name": "센서 007",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_008": {
+    "name": "센서 008",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_009": {
+    "name": "센서 009",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_010": {
+    "name": "센서 010",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_011": {
+    "name": "센서 011",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_012": {
+    "name": "센서 012",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_013": {
+    "name": "센서 013",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_014": {
+    "name": "센서 014",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_015": {
+    "name": "센서 015",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_016": {
+    "name": "센서 016",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_017": {
+    "name": "센서 017",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_018": {
+    "name": "센서 018",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_019": {
+    "name": "센서 019",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_020": {
+    "name": "센서 020",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_021": {
+    "name": "센서 021",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_022": {
+    "name": "센서 022",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_023": {
+    "name": "센서 023",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_024": {
+    "name": "센서 024",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_025": {
+    "name": "센서 025",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_026": {
+    "name": "센서 026",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_027": {
+    "name": "센서 027",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_028": {
+    "name": "센서 028",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_029": {
+    "name": "센서 029",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_030": {
+    "name": "센서 030",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_031": {
+    "name": "센서 031",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_032": {
+    "name": "센서 032",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_033": {
+    "name": "센서 033",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_034": {
+    "name": "센서 034",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_035": {
+    "name": "센서 035",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_036": {
+    "name": "센서 036",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_037": {
+    "name": "센서 037",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_038": {
+    "name": "센서 038",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_039": {
+    "name": "센서 039",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_040": {
+    "name": "센서 040",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_041": {
+    "name": "센서 041",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_042": {
+    "name": "센서 042",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_043": {
+    "name": "센서 043",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_044": {
+    "name": "센서 044",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_045": {
+    "name": "센서 045",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_046": {
+    "name": "센서 046",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_047": {
+    "name": "센서 047",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_048": {
+    "name": "센서 048",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_049": {
+    "name": "센서 049",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_050": {
+    "name": "센서 050",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_051": {
+    "name": "센서 051",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_052": {
+    "name": "센서 052",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_053": {
+    "name": "센서 053",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_054": {
+    "name": "센서 054",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_055": {
+    "name": "센서 055",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_056": {
+    "name": "센서 056",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_057": {
+    "name": "센서 057",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_058": {
+    "name": "센서 058",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_059": {
+    "name": "센서 059",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_060": {
+    "name": "센서 060",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_061": {
+    "name": "센서 061",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_062": {
+    "name": "센서 062",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_063": {
+    "name": "센서 063",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_064": {
+    "name": "센서 064",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_065": {
+    "name": "센서 065",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_066": {
+    "name": "센서 066",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_067": {
+    "name": "센서 067",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_068": {
+    "name": "센서 068",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_069": {
+    "name": "센서 069",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_070": {
+    "name": "센서 070",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_071": {
+    "name": "센서 071",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_072": {
+    "name": "센서 072",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_073": {
+    "name": "센서 073",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_074": {
+    "name": "센서 074",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_075": {
+    "name": "센서 075",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_076": {
+    "name": "센서 076",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_077": {
+    "name": "센서 077",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_078": {
+    "name": "센서 078",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_079": {
+    "name": "센서 079",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_080": {
+    "name": "센서 080",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_081": {
+    "name": "센서 081",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_082": {
+    "name": "센서 082",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_083": {
+    "name": "센서 083",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_084": {
+    "name": "센서 084",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_085": {
+    "name": "센서 085",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_086": {
+    "name": "센서 086",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_087": {
+    "name": "센서 087",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_088": {
+    "name": "센서 088",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_089": {
+    "name": "센서 089",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_090": {
+    "name": "센서 090",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_091": {
+    "name": "센서 091",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_092": {
+    "name": "센서 092",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_093": {
+    "name": "센서 093",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_094": {
+    "name": "센서 094",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_095": {
+    "name": "센서 095",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_096": {
+    "name": "센서 096",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_097": {
+    "name": "센서 097",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_098": {
+    "name": "센서 098",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_099": {
+    "name": "센서 099",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_100": {
+    "name": "센서 100",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_101": {
+    "name": "센서 101",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_102": {
+    "name": "센서 102",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_103": {
+    "name": "센서 103",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_104": {
+    "name": "센서 104",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_105": {
+    "name": "센서 105",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_106": {
+    "name": "센서 106",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_107": {
+    "name": "센서 107",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_108": {
+    "name": "센서 108",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_109": {
+    "name": "센서 109",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_110": {
+    "name": "센서 110",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_111": {
+    "name": "센서 111",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_112": {
+    "name": "센서 112",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_113": {
+    "name": "센서 113",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_114": {
+    "name": "센서 114",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_115": {
+    "name": "센서 115",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_116": {
+    "name": "센서 116",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_117": {
+    "name": "센서 117",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_118": {
+    "name": "센서 118",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_119": {
+    "name": "센서 119",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_120": {
+    "name": "센서 120",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_121": {
+    "name": "센서 121",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_122": {
+    "name": "센서 122",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_123": {
+    "name": "센서 123",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_124": {
+    "name": "센서 124",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_125": {
+    "name": "센서 125",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_126": {
+    "name": "센서 126",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_127": {
+    "name": "센서 127",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_128": {
+    "name": "센서 128",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_129": {
+    "name": "센서 129",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_130": {
+    "name": "센서 130",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_131": {
+    "name": "센서 131",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_132": {
+    "name": "센서 132",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_133": {
+    "name": "센서 133",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_134": {
+    "name": "센서 134",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_135": {
+    "name": "센서 135",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_136": {
+    "name": "센서 136",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_137": {
+    "name": "센서 137",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_138": {
+    "name": "센서 138",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_139": {
+    "name": "센서 139",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_140": {
+    "name": "센서 140",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_141": {
+    "name": "센서 141",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_142": {
+    "name": "센서 142",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_143": {
+    "name": "센서 143",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_144": {
+    "name": "센서 144",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_145": {
+    "name": "센서 145",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_146": {
+    "name": "센서 146",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_147": {
+    "name": "센서 147",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_148": {
+    "name": "센서 148",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_149": {
+    "name": "센서 149",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_150": {
+    "name": "센서 150",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_151": {
+    "name": "센서 151",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_152": {
+    "name": "센서 152",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_153": {
+    "name": "센서 153",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_154": {
+    "name": "센서 154",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_155": {
+    "name": "센서 155",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_156": {
+    "name": "센서 156",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_157": {
+    "name": "센서 157",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_158": {
+    "name": "센서 158",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_159": {
+    "name": "센서 159",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_160": {
+    "name": "센서 160",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_161": {
+    "name": "센서 161",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_162": {
+    "name": "센서 162",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_163": {
+    "name": "센서 163",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_164": {
+    "name": "센서 164",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_165": {
+    "name": "센서 165",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_166": {
+    "name": "센서 166",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_167": {
+    "name": "센서 167",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_168": {
+    "name": "센서 168",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_169": {
+    "name": "센서 169",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_170": {
+    "name": "센서 170",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_171": {
+    "name": "센서 171",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_172": {
+    "name": "센서 172",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_173": {
+    "name": "센서 173",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_174": {
+    "name": "센서 174",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_175": {
+    "name": "센서 175",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_176": {
+    "name": "센서 176",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_177": {
+    "name": "센서 177",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_178": {
+    "name": "센서 178",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_179": {
+    "name": "센서 179",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_180": {
+    "name": "센서 180",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_181": {
+    "name": "센서 181",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_182": {
+    "name": "센서 182",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_183": {
+    "name": "센서 183",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_184": {
+    "name": "센서 184",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_185": {
+    "name": "센서 185",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_186": {
+    "name": "센서 186",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_187": {
+    "name": "센서 187",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_188": {
+    "name": "센서 188",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_189": {
+    "name": "센서 189",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_190": {
+    "name": "센서 190",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_191": {
+    "name": "센서 191",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_192": {
+    "name": "센서 192",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_193": {
+    "name": "센서 193",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_194": {
+    "name": "센서 194",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_195": {
+    "name": "센서 195",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_196": {
+    "name": "센서 196",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_197": {
+    "name": "센서 197",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_198": {
+    "name": "센서 198",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_199": {
+    "name": "센서 199",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_200": {
+    "name": "센서 200",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_201": {
+    "name": "센서 201",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_202": {
+    "name": "센서 202",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_203": {
+    "name": "센서 203",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_204": {
+    "name": "센서 204",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_205": {
+    "name": "센서 205",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_206": {
+    "name": "센서 206",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_207": {
+    "name": "센서 207",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_208": {
+    "name": "센서 208",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_209": {
+    "name": "센서 209",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_210": {
+    "name": "센서 210",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_211": {
+    "name": "센서 211",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_212": {
+    "name": "센서 212",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_213": {
+    "name": "센서 213",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_214": {
+    "name": "센서 214",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_215": {
+    "name": "센서 215",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_216": {
+    "name": "센서 216",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_217": {
+    "name": "센서 217",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_218": {
+    "name": "센서 218",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_219": {
+    "name": "센서 219",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_220": {
+    "name": "센서 220",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_221": {
+    "name": "센서 221",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_222": {
+    "name": "센서 222",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_223": {
+    "name": "센서 223",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_224": {
+    "name": "센서 224",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_225": {
+    "name": "센서 225",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_226": {
+    "name": "센서 226",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_227": {
+    "name": "센서 227",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_228": {
+    "name": "센서 228",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_229": {
+    "name": "센서 229",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_230": {
+    "name": "센서 230",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_231": {
+    "name": "센서 231",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_232": {
+    "name": "센서 232",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_233": {
+    "name": "센서 233",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_234": {
+    "name": "센서 234",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_235": {
+    "name": "센서 235",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_236": {
+    "name": "센서 236",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_237": {
+    "name": "센서 237",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_238": {
+    "name": "센서 238",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_239": {
+    "name": "센서 239",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_240": {
+    "name": "센서 240",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_241": {
+    "name": "센서 241",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_242": {
+    "name": "센서 242",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_243": {
+    "name": "센서 243",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_244": {
+    "name": "센서 244",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_245": {
+    "name": "센서 245",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_246": {
+    "name": "센서 246",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_247": {
+    "name": "센서 247",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_248": {
+    "name": "센서 248",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_249": {
+    "name": "센서 249",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_250": {
+    "name": "센서 250",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_251": {
+    "name": "센서 251",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_252": {
+    "name": "센서 252",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_253": {
+    "name": "센서 253",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_254": {
+    "name": "센서 254",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_255": {
+    "name": "센서 255",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_256": {
+    "name": "센서 256",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_257": {
+    "name": "센서 257",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_258": {
+    "name": "센서 258",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_259": {
+    "name": "센서 259",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_260": {
+    "name": "센서 260",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_261": {
+    "name": "센서 261",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_262": {
+    "name": "센서 262",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_263": {
+    "name": "센서 263",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_264": {
+    "name": "센서 264",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_265": {
+    "name": "센서 265",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_266": {
+    "name": "센서 266",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_267": {
+    "name": "센서 267",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_268": {
+    "name": "센서 268",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_269": {
+    "name": "센서 269",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_270": {
+    "name": "센서 270",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_271": {
+    "name": "센서 271",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_272": {
+    "name": "센서 272",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_273": {
+    "name": "센서 273",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_274": {
+    "name": "센서 274",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_275": {
+    "name": "센서 275",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_276": {
+    "name": "센서 276",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_277": {
+    "name": "센서 277",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_278": {
+    "name": "센서 278",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_279": {
+    "name": "센서 279",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_280": {
+    "name": "센서 280",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_281": {
+    "name": "센서 281",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_282": {
+    "name": "센서 282",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_283": {
+    "name": "센서 283",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_284": {
+    "name": "센서 284",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_285": {
+    "name": "센서 285",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_286": {
+    "name": "센서 286",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_287": {
+    "name": "센서 287",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_288": {
+    "name": "센서 288",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_289": {
+    "name": "센서 289",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_290": {
+    "name": "센서 290",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_291": {
+    "name": "센서 291",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_292": {
+    "name": "센서 292",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_293": {
+    "name": "센서 293",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_294": {
+    "name": "센서 294",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_295": {
+    "name": "센서 295",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_296": {
+    "name": "센서 296",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_297": {
+    "name": "센서 297",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_298": {
+    "name": "센서 298",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_299": {
+    "name": "센서 299",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_300": {
+    "name": "센서 300",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_301": {
+    "name": "센서 301",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_302": {
+    "name": "센서 302",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_303": {
+    "name": "센서 303",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_304": {
+    "name": "센서 304",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_305": {
+    "name": "센서 305",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_306": {
+    "name": "센서 306",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_307": {
+    "name": "센서 307",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_308": {
+    "name": "센서 308",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_309": {
+    "name": "센서 309",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_310": {
+    "name": "센서 310",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_311": {
+    "name": "센서 311",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_312": {
+    "name": "센서 312",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_313": {
+    "name": "센서 313",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_314": {
+    "name": "센서 314",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_315": {
+    "name": "센서 315",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_316": {
+    "name": "센서 316",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_317": {
+    "name": "센서 317",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_318": {
+    "name": "센서 318",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_319": {
+    "name": "센서 319",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_320": {
+    "name": "센서 320",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_321": {
+    "name": "센서 321",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_322": {
+    "name": "센서 322",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_323": {
+    "name": "센서 323",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_324": {
+    "name": "센서 324",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_325": {
+    "name": "센서 325",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_326": {
+    "name": "센서 326",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_327": {
+    "name": "센서 327",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_328": {
+    "name": "센서 328",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_329": {
+    "name": "센서 329",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_330": {
+    "name": "센서 330",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_331": {
+    "name": "센서 331",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_332": {
+    "name": "센서 332",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_333": {
+    "name": "센서 333",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_334": {
+    "name": "센서 334",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_335": {
+    "name": "센서 335",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_336": {
+    "name": "센서 336",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_337": {
+    "name": "센서 337",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_338": {
+    "name": "센서 338",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_339": {
+    "name": "센서 339",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_340": {
+    "name": "센서 340",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_341": {
+    "name": "센서 341",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_342": {
+    "name": "센서 342",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_343": {
+    "name": "센서 343",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_344": {
+    "name": "센서 344",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_345": {
+    "name": "센서 345",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_346": {
+    "name": "센서 346",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_347": {
+    "name": "센서 347",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_348": {
+    "name": "센서 348",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_349": {
+    "name": "센서 349",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_350": {
+    "name": "센서 350",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_351": {
+    "name": "센서 351",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_352": {
+    "name": "센서 352",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_353": {
+    "name": "센서 353",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_354": {
+    "name": "센서 354",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_355": {
+    "name": "센서 355",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_356": {
+    "name": "센서 356",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_357": {
+    "name": "센서 357",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_358": {
+    "name": "센서 358",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_359": {
+    "name": "센서 359",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_360": {
+    "name": "센서 360",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_361": {
+    "name": "센서 361",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_362": {
+    "name": "센서 362",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_363": {
+    "name": "센서 363",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_364": {
+    "name": "센서 364",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_365": {
+    "name": "센서 365",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_366": {
+    "name": "센서 366",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_367": {
+    "name": "센서 367",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_368": {
+    "name": "센서 368",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_369": {
+    "name": "센서 369",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_370": {
+    "name": "센서 370",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_371": {
+    "name": "센서 371",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_372": {
+    "name": "센서 372",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_373": {
+    "name": "센서 373",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_374": {
+    "name": "센서 374",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_375": {
+    "name": "센서 375",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_376": {
+    "name": "센서 376",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_377": {
+    "name": "센서 377",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_378": {
+    "name": "센서 378",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_379": {
+    "name": "센서 379",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_380": {
+    "name": "센서 380",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_381": {
+    "name": "센서 381",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_382": {
+    "name": "센서 382",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_383": {
+    "name": "센서 383",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_384": {
+    "name": "센서 384",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_385": {
+    "name": "센서 385",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_386": {
+    "name": "센서 386",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_387": {
+    "name": "센서 387",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_388": {
+    "name": "센서 388",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_389": {
+    "name": "센서 389",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_390": {
+    "name": "센서 390",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_391": {
+    "name": "센서 391",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_392": {
+    "name": "센서 392",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_393": {
+    "name": "센서 393",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_394": {
+    "name": "센서 394",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_395": {
+    "name": "센서 395",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_396": {
+    "name": "센서 396",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_397": {
+    "name": "센서 397",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_398": {
+    "name": "센서 398",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_399": {
+    "name": "센서 399",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_400": {
+    "name": "센서 400",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_401": {
+    "name": "센서 401",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_402": {
+    "name": "센서 402",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_403": {
+    "name": "센서 403",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_404": {
+    "name": "센서 404",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_405": {
+    "name": "센서 405",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_406": {
+    "name": "센서 406",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_407": {
+    "name": "센서 407",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_408": {
+    "name": "센서 408",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_409": {
+    "name": "센서 409",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_410": {
+    "name": "센서 410",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_411": {
+    "name": "센서 411",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_412": {
+    "name": "센서 412",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_413": {
+    "name": "센서 413",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_414": {
+    "name": "센서 414",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_415": {
+    "name": "센서 415",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_416": {
+    "name": "센서 416",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_417": {
+    "name": "센서 417",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_418": {
+    "name": "센서 418",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_419": {
+    "name": "센서 419",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_420": {
+    "name": "센서 420",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_421": {
+    "name": "센서 421",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_422": {
+    "name": "센서 422",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_423": {
+    "name": "센서 423",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_424": {
+    "name": "센서 424",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_425": {
+    "name": "센서 425",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_426": {
+    "name": "센서 426",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_427": {
+    "name": "센서 427",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_428": {
+    "name": "센서 428",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_429": {
+    "name": "센서 429",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_430": {
+    "name": "센서 430",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_431": {
+    "name": "센서 431",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_432": {
+    "name": "센서 432",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_433": {
+    "name": "센서 433",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_434": {
+    "name": "센서 434",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_435": {
+    "name": "센서 435",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_436": {
+    "name": "센서 436",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_437": {
+    "name": "센서 437",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_438": {
+    "name": "센서 438",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_439": {
+    "name": "센서 439",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_440": {
+    "name": "센서 440",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_441": {
+    "name": "센서 441",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_442": {
+    "name": "센서 442",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_443": {
+    "name": "센서 443",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_444": {
+    "name": "센서 444",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_445": {
+    "name": "센서 445",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_446": {
+    "name": "센서 446",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_447": {
+    "name": "센서 447",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_448": {
+    "name": "센서 448",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_449": {
+    "name": "센서 449",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_450": {
+    "name": "센서 450",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_451": {
+    "name": "센서 451",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_452": {
+    "name": "센서 452",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_453": {
+    "name": "센서 453",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_454": {
+    "name": "센서 454",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_455": {
+    "name": "센서 455",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_456": {
+    "name": "센서 456",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_457": {
+    "name": "센서 457",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_458": {
+    "name": "센서 458",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_459": {
+    "name": "센서 459",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_460": {
+    "name": "센서 460",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_461": {
+    "name": "센서 461",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_462": {
+    "name": "센서 462",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_463": {
+    "name": "센서 463",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_464": {
+    "name": "센서 464",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_465": {
+    "name": "센서 465",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_466": {
+    "name": "센서 466",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_467": {
+    "name": "센서 467",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_468": {
+    "name": "센서 468",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_469": {
+    "name": "센서 469",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_470": {
+    "name": "센서 470",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_471": {
+    "name": "센서 471",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_472": {
+    "name": "센서 472",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_473": {
+    "name": "센서 473",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_474": {
+    "name": "센서 474",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_475": {
+    "name": "센서 475",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_476": {
+    "name": "센서 476",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_477": {
+    "name": "센서 477",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_478": {
+    "name": "센서 478",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_479": {
+    "name": "센서 479",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_480": {
+    "name": "센서 480",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_481": {
+    "name": "센서 481",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_482": {
+    "name": "센서 482",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_483": {
+    "name": "센서 483",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_484": {
+    "name": "센서 484",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_485": {
+    "name": "센서 485",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_486": {
+    "name": "센서 486",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_487": {
+    "name": "센서 487",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_488": {
+    "name": "센서 488",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_489": {
+    "name": "센서 489",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_490": {
+    "name": "센서 490",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_491": {
+    "name": "센서 491",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_492": {
+    "name": "센서 492",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_493": {
+    "name": "센서 493",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_494": {
+    "name": "센서 494",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_495": {
+    "name": "센서 495",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_496": {
+    "name": "센서 496",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_497": {
+    "name": "센서 497",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_498": {
+    "name": "센서 498",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_499": {
+    "name": "센서 499",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_500": {
+    "name": "센서 500",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_501": {
+    "name": "센서 501",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_502": {
+    "name": "센서 502",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_503": {
+    "name": "센서 503",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_504": {
+    "name": "센서 504",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_505": {
+    "name": "센서 505",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_506": {
+    "name": "센서 506",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_507": {
+    "name": "센서 507",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_508": {
+    "name": "센서 508",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_509": {
+    "name": "센서 509",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_510": {
+    "name": "센서 510",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_511": {
+    "name": "센서 511",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_512": {
+    "name": "센서 512",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_513": {
+    "name": "센서 513",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_514": {
+    "name": "센서 514",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_515": {
+    "name": "센서 515",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_516": {
+    "name": "센서 516",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_517": {
+    "name": "센서 517",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_518": {
+    "name": "센서 518",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_519": {
+    "name": "센서 519",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_520": {
+    "name": "센서 520",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_521": {
+    "name": "센서 521",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_522": {
+    "name": "센서 522",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_523": {
+    "name": "센서 523",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_524": {
+    "name": "센서 524",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_525": {
+    "name": "센서 525",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_526": {
+    "name": "센서 526",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_527": {
+    "name": "센서 527",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_528": {
+    "name": "센서 528",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_529": {
+    "name": "센서 529",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_530": {
+    "name": "센서 530",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_531": {
+    "name": "센서 531",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_532": {
+    "name": "센서 532",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_533": {
+    "name": "센서 533",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_534": {
+    "name": "센서 534",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_535": {
+    "name": "센서 535",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_536": {
+    "name": "센서 536",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_537": {
+    "name": "센서 537",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_538": {
+    "name": "센서 538",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_539": {
+    "name": "센서 539",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_540": {
+    "name": "센서 540",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_541": {
+    "name": "센서 541",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_542": {
+    "name": "센서 542",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_543": {
+    "name": "센서 543",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_544": {
+    "name": "센서 544",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_545": {
+    "name": "센서 545",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_546": {
+    "name": "센서 546",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_547": {
+    "name": "센서 547",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_548": {
+    "name": "센서 548",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_549": {
+    "name": "센서 549",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_550": {
+    "name": "센서 550",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_551": {
+    "name": "센서 551",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_552": {
+    "name": "센서 552",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_553": {
+    "name": "센서 553",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_554": {
+    "name": "센서 554",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_555": {
+    "name": "센서 555",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_556": {
+    "name": "센서 556",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_557": {
+    "name": "센서 557",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_558": {
+    "name": "센서 558",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_559": {
+    "name": "센서 559",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_560": {
+    "name": "센서 560",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_561": {
+    "name": "센서 561",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_562": {
+    "name": "센서 562",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_563": {
+    "name": "센서 563",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_564": {
+    "name": "센서 564",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_565": {
+    "name": "센서 565",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_566": {
+    "name": "센서 566",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_567": {
+    "name": "센서 567",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_568": {
+    "name": "센서 568",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_569": {
+    "name": "센서 569",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_570": {
+    "name": "센서 570",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_571": {
+    "name": "센서 571",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_572": {
+    "name": "센서 572",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_573": {
+    "name": "센서 573",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_574": {
+    "name": "센서 574",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_575": {
+    "name": "센서 575",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_576": {
+    "name": "센서 576",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_577": {
+    "name": "센서 577",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_578": {
+    "name": "센서 578",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_579": {
+    "name": "센서 579",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_580": {
+    "name": "센서 580",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_581": {
+    "name": "센서 581",
+    "unit": null,
+    "role": "other",
+    "in_data": true,
+    "in_model_input": false
+  },
+  "sensor_582": {
+    "name": "센서 582",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_583": {
+    "name": "센서 583",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_584": {
+    "name": "센서 584",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_585": {
+    "name": "센서 585",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_586": {
+    "name": "센서 586",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_587": {
+    "name": "센서 587",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_588": {
+    "name": "센서 588",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  },
+  "sensor_589": {
+    "name": "센서 589",
+    "unit": null,
+    "role": "feature",
+    "in_data": true,
+    "in_model_input": true
+  }
+}

@@ -1,0 +1,110 @@
+/* 화면 모양: DESIGN.md (Evreghen Command Center). config.toml로 안 되는 부분만 여기서 꾸민다 (AGENTS.md 7장). */
+
+/* 한글 대체 글꼴 (인터넷이 없으면 맑은 고딕으로 보인다) */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+
+:root {
+  --ev-bg: #fcfaf7;
+  --ev-card: #ffffff;
+  --ev-text: #423d38;
+  --ev-muted: #797067;
+  --ev-outline: #e3e0dd;
+  --ev-primary: #fe6e00;
+  --ev-primary-strong: #ff6b00;
+  --ev-shadow: 0 1px 3px rgba(0, 0, 0, 0.10), 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+/* ---- 본문 폭: 가운데 1400px, 좌우 32px */
+[data-testid="stMainBlockContainer"] {
+  max-width: 1400px;
+  padding-left: 32px;
+  padding-right: 32px;
+  padding-top: 88px;
+}
+
+/* ---- 셸: 위쪽 바와 사이드바는 70% 검정 + 흐림(어두운 유리) */
+[data-testid="stHeader"] {
+  height: 64px;
+  background: rgba(0, 0, 0, 0.70);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+[data-testid="stHeader"] [data-testid="stToolbar"] { height: 64px; }
+[data-testid="stHeader"] button,
+[data-testid="stHeader"] span,
+[data-testid="stHeader"] svg { color: rgba(255, 255, 255, 0.85) !important; fill: rgba(255, 255, 255, 0.85); }
+
+[data-testid="stSidebar"] {
+  background: rgba(0, 0, 0, 0.70);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+}
+[data-testid="stSidebar"] * { color: rgba(255, 255, 255, 0.85); }
+
+/* 메뉴 항목: 평소 흰색 70%, 선택·마우스 올림은 주황 채움 + 흰 글자 */
+[data-testid="stSidebarNavLink"],
+[data-testid="stTopNavLink"] {
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+[data-testid="stSidebarNavLink"] span,
+[data-testid="stTopNavLink"] span { color: rgba(255, 255, 255, 0.70) !important; }
+[data-testid="stSidebarNavLink"]:hover,
+[data-testid="stTopNavLink"]:hover,
+[data-testid="stSidebarNavLink"][aria-current="page"],
+[data-testid="stTopNavLink"][aria-current="page"] {
+  background-color: var(--ev-primary) !important;
+}
+[data-testid="stSidebarNavLink"]:hover span,
+[data-testid="stTopNavLink"]:hover span,
+[data-testid="stSidebarNavLink"][aria-current="page"] span,
+[data-testid="stTopNavLink"][aria-current="page"] span { color: #ffffff !important; }
+
+/* ---- 제목: 굵고 촘촘하게 */
+h1 { font-size: 2rem !important; font-weight: 700 !important; letter-spacing: -0.025em; }
+h2, h3 { font-weight: 700 !important; letter-spacing: -0.01em; }
+.st-key-page-header { padding-bottom: 8px; border-bottom: 1px solid var(--ev-outline); margin-bottom: 8px; }
+.st-key-page-header [data-testid="stCaptionContainer"] {
+  text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; color: var(--ev-primary-strong);
+}
+
+/* ---- 필터 줄: 조용한 흰 카드 */
+.st-key-filter-bar {
+  background: var(--ev-card);
+  border: 1px solid var(--ev-outline);
+  border-radius: 12px;
+  box-shadow: var(--ev-shadow);
+  padding: 12px 16px;
+  gap: 16px;
+}
+
+/* ---- 카드: 지표, 차트, 표는 같은 흰 카드 가족 */
+[data-testid="stMetric"],
+[data-testid="stPlotlyChart"],
+[data-testid="stDataFrame"] {
+  background: var(--ev-card);
+  border: 1px solid var(--ev-outline);
+  border-radius: 12px;
+  box-shadow: var(--ev-shadow);
+}
+[data-testid="stMetric"] { padding: 16px 20px; }
+[data-testid="stPlotlyChart"] { padding: 8px; }
+[data-testid="stDataFrame"] { padding: 4px; }
+
+/* 지표 이름은 작은 대문자 라벨 느낌, 값은 굵게 */
+[data-testid="stMetricLabel"] p {
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; color: var(--ev-muted);
+}
+[data-testid="stMetricValue"] { font-weight: 700; color: var(--ev-text); }
+
+/* ---- 버튼: 주 버튼은 주황, 마우스 올리면 진한 주황 */
+[data-testid="stBaseButton-primary"]:hover { background-color: var(--ev-primary-strong); border-color: var(--ev-primary-strong); }
+
+/* ---- 펼침 상자, 알림 상자도 카드 모서리에 맞춘다 */
+[data-testid="stExpander"] details { border-radius: 12px; background: var(--ev-card); }
+[data-testid="stAlert"] { border-radius: 12px; }

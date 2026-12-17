@@ -1,0 +1,14 @@
+# 실행 환경 (각 PC, 배포 서버가 requirements.txt로 다시 만든다)
+.venv/
+.tools/
+__pycache__/
+*.pyc
+
+# 결과 zip을 앱이 자동으로 푼 폴더 (zip만 올리면 서버에서 다시 푼다)
+bundle/*/
+
+# Windows가 받은 파일 옆에 만드는 정보 파일, 기타
+*:Zone.Identifier
+*Zone.Identifier
+.DS_Store
+Thumbs.db
